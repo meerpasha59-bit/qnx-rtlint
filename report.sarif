@@ -1,0 +1,168 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://json.schemastore.org/sarif-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "qnx-rtlint",
+          "version": "0.1.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "QNX001",
+          "level": "warning",
+          "message": {
+            "text": "static PTHREAD_MUTEX_INITIALIZER uses no priority protocol; use pthread_mutexattr_setprotocol(PTHREAD_PRIO_INHERIT)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/sensor_server/sensor_server.c"
+                },
+                "region": {
+                  "startLine": 11
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "QNX002",
+          "level": "error",
+          "message": {
+            "text": "blocking/non-async-safe call in interrupt handler 'isr_handler'"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/sensor_server/sensor_server.c"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "QNX003",
+          "level": "warning",
+          "message": {
+            "text": "blocking/allocating call in file with high-priority thread (prio 60)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/sensor_server/sensor_server.c"
+                },
+                "region": {
+                  "startLine": 15
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "QNX006",
+          "level": "note",
+          "message": {
+            "text": "ChannelCreate(0): consider _NTO_CHF_DISCONNECT|_NTO_CHF_UNBLOCK|_NTO_CHF_FIXED_PRIORITY to handle client death/unblock and avoid priority skew"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/sensor_server/sensor_server.c"
+                },
+                "region": {
+                  "startLine": 22
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "QNX005",
+          "level": "warning",
+          "message": {
+            "text": "'server_thread': continue/break without MsgReply/MsgError on this path"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/sensor_server/sensor_server.c"
+                },
+                "region": {
+                  "startLine": 25
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "QNX004",
+          "level": "warning",
+          "message": {
+            "text": "MsgSend without preceding TimerTimeout(): server hang blocks client forever"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/sensor_server/sensor_server.c"
+                },
+                "region": {
+                  "startLine": 34
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "QNX001",
+          "level": "error",
+          "message": {
+            "text": "pthread_mutex_init without PTHREAD_PRIO_INHERIT/PROTECT (pthread_mutexattr_setprotocol): unbounded priority inversion"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/sensor_server/sensor_server.c"
+                },
+                "region": {
+                  "startLine": 41
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "QNX003",
+          "level": "warning",
+          "message": {
+            "text": "blocking/allocating call in file with high-priority thread (prio 60)"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "examples/sensor_server/sensor_server.c"
+                },
+                "region": {
+                  "startLine": 44
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

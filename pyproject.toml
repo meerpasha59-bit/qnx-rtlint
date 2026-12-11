@@ -1,0 +1,13 @@
+[build-system]
+requires=["setuptools>=61"]
+build-backend="setuptools.build_meta"
+[project]
+name="qnx-rtlint"
+version="0.1.0"
+description="Host-based real-time lint for QNX SDP 8.0 C/C++ projects"
+requires-python=">=3.9"
+license={text="MIT"}
+[project.scripts]
+qnx-rtlint="qnx_rtlint.cli:main"
+[tool.setuptools.packages.find]
+where=["src"]

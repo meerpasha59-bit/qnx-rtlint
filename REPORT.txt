@@ -1,0 +1,9 @@
+examples/sensor_server/sensor_server.c:11: warning [QNX001] static PTHREAD_MUTEX_INITIALIZER uses no priority protocol; use pthread_mutexattr_setprotocol(PTHREAD_PRIO_INHERIT)
+examples/sensor_server/sensor_server.c:15: error [QNX002] blocking/non-async-safe call in interrupt handler 'isr_handler'
+examples/sensor_server/sensor_server.c:15: warning [QNX003] blocking/allocating call in file with high-priority thread (prio 60)
+examples/sensor_server/sensor_server.c:22: info [QNX006] ChannelCreate(0): consider _NTO_CHF_DISCONNECT|_NTO_CHF_UNBLOCK|_NTO_CHF_FIXED_PRIORITY to handle client death/unblock and avoid priority skew
+examples/sensor_server/sensor_server.c:25: warning [QNX005] 'server_thread': continue/break without MsgReply/MsgError on this path
+examples/sensor_server/sensor_server.c:34: warning [QNX004] MsgSend without preceding TimerTimeout(): server hang blocks client forever
+examples/sensor_server/sensor_server.c:41: error [QNX001] pthread_mutex_init without PTHREAD_PRIO_INHERIT/PROTECT (pthread_mutexattr_setprotocol): unbounded priority inversion
+examples/sensor_server/sensor_server.c:44: warning [QNX003] blocking/allocating call in file with high-priority thread (prio 60)
+8 finding(s)
